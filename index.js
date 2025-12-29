@@ -8,6 +8,8 @@ const users = require("./routes/users");
 const products = require("./routes/products");
 const employees = require("./routes/employees");
 const register = require("./routes/register");
+const login = require("./routes/login");
+const profile = require("./routes/profile");
 
 // create express app by using express function
 const app = express();
@@ -35,6 +37,8 @@ app.use("/api/users", users);
 app.use("/api/products", products);
 app.use("/api/employees", employees);
 app.use("/api/register", register);
+app.use("/api/login", login);
+app.use("/api/profile", profile);
 
 // route
 // localhost:8000
